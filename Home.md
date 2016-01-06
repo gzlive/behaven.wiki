@@ -1,1 +1,1 @@
-[Tutorial](https://github.com/gzlive/behaven/blob/wiki/Tutorial.md)
+Go to [wiki](https://github.com/gzlive/behaven/tree/wiki).
